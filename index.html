@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Starbucks Clone</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-light bg-white px-5 py-3">
+  <a class="navbar-brand d-flex align-items-center" href="#">
+    <img src="icons/Starbucks_Corporation_Logo.png" alt="Starbucks Logo" width="49">
+  </a>
+  <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent">
+    <span class="navbar-toggler-icon"></span>
+  </button>
+  <div class="collapse navbar-collapse" id="navbarContent">
+    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+      <li class="nav-item"><a class="nav-link" href="#">Menu</a></li>
+      <li class="nav-item"><a class="nav-link" href="#">Rewards</a></li>
+      <li class="nav-item"><a class="nav-link" href="#">Gift Cards</a></li>
+    </ul>
+    <ul class="navbar-nav ms-auto mb-2 mb-lg-0 d-flex align-items-center pe-3">
+      <li class="nav-item">
+        <button class="btn btn-find-store pe-3">
+          <i class="bi bi-geo-alt-fill" style="font-size: 1.2rem;"></i>
+          Find a store
+        </button>
+      </li>
+      <li class="nav-item"><a class="btn btn-signin" href="#">Sign In</a></li>
+      <li class="nav-item"><a class="btn btn-dark btn-join" href="#">Join Now</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- Promo bar -->
+<div class="promo-bar">
+  <p>It's a great day for coffee</p>
+  <button>Start an Order</button>
+</div>
+
+<!-- Section 1: Protein Coffee -->
+<div class="container-fluid px-0 py-3">
+  <div class="row g-0 align-items-stretch">
+    <div class="col-12 col-md-6 p-0">
+      <img src="icons/coffee pic.webp" alt="Coffee" class="img-fluid w-100 h-100" style="object-fit: cover;">
+    </div>
+    <div class="col-12 col-md-6 d-flex justify-content-center align-items-center" style="background-color: #5f4633;">
+      <div class="text-center text-light px-4 py-4">
+        <h2 class="fw-bold mb-4" style="font-size: 2.7rem; letter-spacing: 2px;">Protein just dropped</h2>
+        <p class="mb-4" style="font-size: 1.5rem; line-height: 1.6;">
+          Your drink is getting a major upgrade.<br>
+          Level up with protein cold foam or<br>
+          protein-boosted milk, or choose a new<br>
+          favorite from our menu.*
+        </p>
+        <a href="#" class="btn btn-custom rounded-pill px-4 py-2">Learn More</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Section 2: Fall -->
+<div class="container-fluid px-0 py-3">
+  <div class="row g-0 align-items-stretch">
+    <div class="col-12 col-md-6 d-flex flex-column justify-content-center px-4" style="background-color:#f8f0e5; color:#5f4633; text-align:center;">
+      <h2 class="fw-bold mb-3" style="font-size: 1.5rem;">Fall. Starts. Now.</h2>
+      <p class="mb-4" style="font-size: 1.1rem; line-height: 1.6;">
+        Our fall flavors are officially here. Time for all <br> 
+        things pumpkin and pecan, including the new <br> 
+        Pecan Oatmilk Cortado.
+      </p>
+      <a href="#" class="btn btn-fall rounded-pill px-4 py-2 mx-auto">View the Menu</a>
+    </div>
+    <div class="col-12 col-md-6 p-0">
+      <img src="icons/coffee2ndrow.jpg" alt="Fall Coffee" class="img-fluid w-100 h-100" style="object-fit: cover;">
+    </div>
+  </div>
+</div>
+
+<!-- Section 3: Starbucks Free Drink -->
+<div class="container-fluid px-0 py-3">
+  <div class="row g-0 align-items-stretch">
+    <div class="col-12 col-md-6 p-0">
+      <img src="icons/coffee3rdrow.webp" alt="Starbucks Free Drink" class="img-fluid w-100 h-100" style="object-fit: cover;">
+    </div>
+    <div class="col-12 col-md-6 d-flex flex-column justify-content-center px-4" style="background-color:#f8f0e5; color:#00704a; text-align:center; font-family: var(--typefacePrimary);">
+      <h2 class="fw-bold mb-3" style="font-size: 1.5rem;">Love it? Get it free.</h2>
+      <p class="mb-4" style="font-size: 1.2rem; line-height: 1.75; font-weight: 400; letter-spacing: -.01em;">
+        Just join Starbucks® Rewards and enjoy a <strong>free</strong><br>
+        <strong>drink</strong> with a qualifying purchase during your first<br>
+        week.**
+      </p>
+      <a href="#" class="btn btn-join-order rounded-pill px-4 py-2 mx-auto">Join & Order</a>
+    </div>
+  </div>
+</div>
+
+<!-- Section 4: Enchanting Collection -->
+<div class="container-fluid px-0 py-3">
+  <div class="row g-0 align-items-stretch">
+    <div class="col-12 col-md-6 d-flex flex-column justify-content-center px-4" style="background-color:#61381c; color:#f8f0e5; text-align:center;">
+      <h2 class="fw-bold mb-3" style="font-size: 1.5rem;">Our enchanting new collection</h2>
+      <p class="mb-4" style="font-size: 1.1rem; line-height: 1.6;">
+        American artist Mike Willcox honors coffee- <br> 
+        growing regions with captivating Art Deco<br> 
+        symbolism. For a limited time.
+      </p>
+      <a href="#" class="btn btn-custom rounded-pill px-4 py-2 mx-auto">Learn More</a>
+    </div>
+    <div class="col-12 col-md-6 p-0">
+      <img src="icons/coffee4throw.webp" alt="Fall Coffee" class="img-fluid w-100 h-100" style="object-fit: cover;">
+    </div>
+  </div>
+</div>
+
+<!-- Section 5: Freshly Brewed -->
+<div class="container-fluid px-0 py-3">
+  <div class="row g-0 align-items-stretch">
+    <div class="col-12 col-md-6 p-0">
+      <img src="icons/coffee5throw.jpg" alt="Coffee" class="img-fluid w-100 h-100" style="object-fit: cover;">
+    </div>
+    <div class="col-12 col-md-6 d-flex align-items-center justify-content-center" style="background-color: #32462f;">
+      <div class="text-center text-light px-4 py-4">
+        <h2 class="fw-bold mb-4" style="font-size: 2.7rem; letter-spacing: 2px;">Freshly brewed,<br>just for you</h2>
+        <p class="mb-4" style="font-size: 1.5rem; line-height: 1.6;">
+          Order your favorite light, medium, dark<br>
+          or decaf Starbucks coffee roast and our<br>
+          baristas will brew a fresh cup.<br>
+        </p>
+        <a href="#" class="btn btn-green rounded-pill px-4 py-2 mx-auto">Learn More</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<section class="info-section text-center">
+  <div class="container-fluid">
+    <p class="protein-info mb-5">
+      *Protein Info: Assumes grande size. Grams of protein are approximate. Customizations: Additional
+      <br>
+      charges may apply for customizations.
+    </p>
+
+    <div style="height: 3.5rem;"></div> <!-- blank space between paragraphs -->
+
+    <p class="disclaimer-text mb-4">
+      **Valid for new Starbucks Rewards members for 7 days from sign up. Coupon will be available in
+      <br>
+      the offers tab of your Starbucks app following sign up and may take up to 48 hours to arrive. Good
+      <br>
+      at participating U.S. stores for a handcrafted menu-sized beverage ($8 max value) with qualifying
+      <br>
+      purchase. Qualifying purchase excludes alcohol, Starbucks Cards, and Starbucks Cards reloads.
+      <br>
+      Limit one. Cannot be combined with other offers or discounts. Excludes delivery services. Sign up
+      <br>
+      by 1/5/2026.
+    </p>
+
+<!-- Divider Line -->
+<div class="divider"></div>
+
+<section class="second-last-footer ">
+  <div class="container-fluid px-0 ">
+    <div class="row gx-2 gy-4 justify-content-start">
+
+      <!-- Column 1: About Us -->
+      <div class="col-12 col-lg-2 footer-column ms-0">
+        <h5 class="footer-heading collapsed" data-bs-toggle="collapse" data-bs-target="#aboutUsCollapse">
+          About Us <i class="bi bi-chevron-down d-lg-none float-end"></i>
+        </h5>
+        <ul class="footer-links list-unstyled collapse d-lg-block" id="aboutUsCollapse">
+          <li><a href="#" class="footer-link d-block lh-lg">Our Company</a></li>
+          <li><a href="#" class="footer-link d-block lh-lg">Our Coffee</a></li>
+          <li><a href="#" class="footer-link d-block lh-lg">About Starbucks</a></li>
+          <li><a href="#" class="footer-link d-block lh-lg">Starbucks Archive</a></li>
+          <li><a href="#" class="footer-link d-block lh-lg">Investor Relations</a></li>
+          <li><a href="#" class="footer-link d-block lh-lg">Customer Service</a></li>
+          <li><a href="#" class="footer-link d-block lh-lg">Contact Us</a></li>
+        </ul>
+      </div>
+
+      <!-- Column 2: Careers -->
+      <div class="col-12 col-lg-2 footer-column">
+        <h5 class="footer-heading collapsed" data-bs-toggle="collapse" data-bs-target="#careersCollapse">
+          Careers <i class="bi bi-chevron-down d-lg-none float-end"></i>
+        </h5>
+        <ul class="footer-links list-unstyled collapse d-lg-block" id="careersCollapse">
+          <li><a href="#" class="footer-link d-block lh-lg">Culture and Values</a></li>
+          <li><a href="#" class="footer-link d-block lh-lg">Belonging at Starbucks</a></li>
+          <li><a href="#" class="footer-link d-block lh-lg">College Achievement<br>Plan</a></li>
+          <li><a href="#" class="footer-link d-block lh-lg">Alumni Community</a></li>
+          <li><a href="#" class="footer-link d-block lh-lg">U.S. Careers</a></li>
+          <li><a href="#" class="footer-link d-block lh-lg">International Careers</a></li>
+        </ul>
+      </div>
+
+      <!-- Column 3: Social Impact -->
+      <div class="hello col-12 col-lg-2 footer-column ps-5">
+        <h5 class="footer-heading collapsed" data-bs-toggle="collapse" data-bs-target="#socialImpactCollapse">
+          Social Impact <i class="bi bi-chevron-down d-lg-none float-end"></i>
+        </h5>
+        <ul class="footer-links list-unstyled collapse d-lg-block" id="socialImpactCollapse">
+          <li><a href="#" class="footer-link d-block lh-lg">Communities</a></li>
+          <li><a href="#" class="footer-link d-block lh-lg">Starbucks Foundation</a></li>
+          <li><a href="#" class="footer-link d-block lh-lg">Sustainability</a></li>
+          <li><a href="#" class="footer-link d-block lh-lg">Environmental and Social<br>Impact Reporting</a></li>
+        </ul>
+      </div>
+
+      <!-- Column 4: For Business Partners -->
+      <div class=" hello col-12 col-lg-3 footer-column ps-5">
+        <h5 class="footer-heading collapsed" data-bs-toggle="collapse" data-bs-target="#businessCollapse">
+          For Business Partners <i class="bi bi-chevron-down d-lg-none float-end"></i>
+        </h5>
+        <ul class="footer-links list-unstyled collapse d-lg-block" id="businessCollapse">
+          <li><a href="#" class="footer-link d-block lh-lg">Landlord Support Center</a></li>
+          <li><a href="#" class="footer-link d-block lh-lg">Suppliers</a></li>
+          <li><a href="#" class="footer-link d-block lh-lg">Corporate Gift Card Sales</a></li>
+          <li><a href="#" class="footer-link d-block lh-lg">Office and Foodservice<br>Coffee</a></li>
+        </ul>
+      </div>
+
+      <!-- Column 5: Order and Pickup -->
+      <div class="col-12 col-lg-2 footer-column">
+        <h5 class="footer-heading collapsed" data-bs-toggle="collapse" data-bs-target="#orderCollapse">
+          Order and Pickup <i class="bi bi-chevron-down d-lg-none float-end"></i>
+        </h5>
+        <ul class="footer-links list-unstyled collapse d-lg-block" id="orderCollapse">
+          <li><a href="#" class="footer-link d-block lh-lg">Order on the App</a></li>
+          <li><a href="#" class="footer-link d-block lh-lg">Order on the Web</a></li>
+          <li><a href="#" class="footer-link d-block lh-lg">Delivery</a></li>
+          <li><a href="#" class="footer-link d-block lh-lg">Order and Pickup<br>Options</a></li>
+          <li><a href="#" class="footer-link d-block lh-lg">Explore and Find Coffee<br>for Home</a></li>
+        </ul>
+      </div>
+
+      <div class="col-12 col-lg-1 footer-column"></div>
+    </div>
+  </div>
+</section>
+
+<!-- Divider Line -->
+<div class="footer-divider"></div>
+
+<footer class="py-4">
+  <div class="container fluid ps-0">
+    <!-- Social Icons Row -->
+    <div class="d-flex align-items-center mb-3">
+      <a href="#" class="social-btn me-2">
+        <i class="bi bi-spotify"></i>
+      </a>
+      <a href="#" class="social-btn me-2">
+        <i class="bi bi-facebook"></i>
+      </a>
+      <a href="#" class="social-btn me-2">
+        <i class="bi bi-pinterest"></i>
+      </a>
+      <a href="#" class="social-btn me-2">
+        <i class="bi bi-instagram"></i>
+      </a>
+      <a href="#" class="social-btn me-2">
+        <i class="bi bi-youtube"></i>
+      </a>
+      <a href="#" class="social-btn">
+        <i class="bi bi-twitter-x"></i>
+      </a>
+    </div>
+
+    <!-- Links (vertically aligned left) -->
+    <ul class="list-unstyled mb-4">
+      <li><a href="#" class="footer-link d-block lh-lg">Privacy Notice</a></li>
+      <li><a href="#" class="footer-link d-block lh-lg">Consumer Health Privacy Notice</a></li>
+      <li><a href="#" class="footer-link d-block lh-lg">Terms of Use</a></li>
+      <li><a href="#" class="footer-link d-block lh-lg">Do Not Sell or Share My Personal Information</a></li>
+      <li><a href="#" class="footer-link d-block lh-lg">CA Supply Chain Act</a></li>
+      <li><a href="#" class="footer-link d-block lh-lg">Accessibility</a></li>
+      <li><a href="#" class="footer-link d-block lh-lg">Cookie Preferences</a></li>
+    </ul>
+
+    <!-- Copyright -->
+    <div class="d-flex justify-content-start">
+        <p class="text-muted small mt-4 mb-0 ms-0">
+            © 2025 Starbucks Coffee Company. All rights reserved.
+        </p>
+    </div>
+
+  </div>
+</footer>
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

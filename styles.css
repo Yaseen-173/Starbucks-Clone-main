@@ -1,0 +1,352 @@
+body, .navbar, .nav-link, .btn {
+      font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+}
+
+/* Navbar left links */
+.navbar-nav .nav-link {
+    margin-left: 1rem;
+    font-weight: 700; /* bold */
+    color: #000 !important; /* black text */
+    text-transform: uppercase; /* all caps */
+    letter-spacing: 0.5px;
+    font-size: 0.85rem;
+}
+
+/* Right side items spacing */
+.navbar-nav.ms-auto .nav-item {
+    margin-left: 1rem;
+}
+
+/* Find a store button */
+.btn-find-store {
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+    color: #000;
+    font-weight: 600;
+    background: none;
+    border: none;
+    padding: 0.25rem 0.5rem;
+    font-size: 0.85rem;
+}
+.btn-find-store:hover {
+    color: #00704a; /* Starbucks green hover */
+}
+
+/* Join Now button in Navbar */
+.btn-join {
+  background-color: #000 !important;  /* black background */
+  color: #fff !important;             /* white text */
+  border: 1px solid #000 !important;  /* black border */
+  border-radius: 50px;
+  padding: 0.35rem 1.2rem;
+  font-weight: 600;
+  font-size: 0.85rem;
+  transition: background-color 0.3s ease;
+}
+
+.btn-join:hover {
+  background-color: rgb(57, 56, 56) !important; /* light green tint */
+  color: white !important;                                   /* black text */
+  border-color: #000 !important;
+}
+
+/* Join & Order button in Free Drink section */
+.btn-join-order {
+  background-color: transparent;
+  color: #000;
+  border: 1px solid #000;
+  border-radius: 50px;
+  padding: 0.35rem 1.2rem;
+  font-weight: 600;
+  font-size: 0.9rem;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.btn-join-order:hover {
+  background-color: hsl(158deg 100% 23% / 10%); /* same soft green tint as Sign In hover */
+  color: #000;
+}
+
+/* Sign In button */
+.btn-signin {
+    border-radius: 50px;
+    padding: 0.35rem 1.2rem;
+    font-weight: 600;
+    color: #000;
+    background: transparent;
+    border: 1px solid #000;
+    transition: background 0.3s;
+    font-size: 0.85rem;
+}
+.btn-signin:hover {
+    background: hsl(158deg 100% 23% / 10%); /* light shade on hover */
+    color: #000;
+}
+
+/* Hover effect for navbar links */
+.navbar-nav .nav-link:hover {
+    color: #00704a !important; /* Starbucks green hover */
+}
+
+.promo-bar {
+    background-color: #32462f; /* Starbucks green */
+    color: white;
+    display: flex;
+    justify-content: center;    /* center horizontally */
+    align-items: center;        /* center vertically */
+    padding: 15px 20px;         /* reduce padding for compact look */
+    gap: 15px;                  /* space between text and button */
+    font-family: Arial, sans-serif;
+    font-size: 19px;            /* slightly smaller text */
+    font-weight: 600;
+    height: 100px; 
+}
+.promo-bar p {
+  margin: 0;                  /* remove default margin so text is vertically centered */
+}
+
+.promo-bar button {
+  background-color: transparent;  
+  border: 2px solid white;
+  color: white;
+  padding: 6px 14px;          /* smaller padding for compact size */
+  cursor: pointer;
+  border-radius: 20px;        /* pill-shaped button */
+  font-size: 17px;
+  font-weight: 500;
+  transition: background-color 0.3s, color 0.3s;
+}
+.promo-bar button:hover {
+    background-color: #2a3a28; /* slightly darker green */
+}
+
+.btn-custom {
+  border: 1px solid white;
+  color: white;
+  background-color: transparent;
+  transition: 0.3s;
+}
+.btn-custom:hover {
+  background-color: #4b3621; /* dark brown */
+  color: white;
+}
+
+/* Button for Fall Section */
+.btn-fall {
+  background-color: #00704a; /* Starbucks green */
+  color: white;
+  border: none;
+  transition: 0.3s;
+}
+.btn-fall:hover {
+  background-color: #005c38; /* slightly darker green on hover */
+  color: white;
+}
+
+.btn-join-order {
+  color: black; /* Starbucks green */
+  border: 1px solid black;
+  background-color: transparent;
+  font-weight: 600;
+  border-radius: 50px;
+  transition: all 0.3s ease;
+}
+
+.btn-join-order:hover {
+  background-color: grey;/* soft green tint */
+  color:black;
+  border-color:black;
+}
+
+/* Green section buttons */
+.btn-green {
+    background-color: transparent;   /* transparent background */
+    border: 1px solid #fff;          /* white border */
+    color: #fff;                     /* white text */
+    width: auto;                     /* button auto width */
+}
+.btn-green:hover {
+    background-color: rgba(39, 58, 36, 0.8); /* slightly darker green on hover */
+    color: #fff;
+    text-decoration: none;
+}
+
+.text-bar {
+  padding: 70px 0; /* a little more height than section 4 */
+  border-top: 1px solid #ddd;
+  border-bottom: 1px solid #ddd;
+  background-color: #fff; /* keep it clean and minimal */
+}
+
+.text-bar-heading {
+  font-family: SoDoSans, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-weight: 700;
+  color: #1e3932; /* Starbucks dark green */
+  margin-bottom: 10px;
+}
+
+.text-bar-subtext {
+  font-family: SoDoSans, Helvetica Neue, Helvetica, Arial, sans-serif;
+  color: #555;
+  font-size: 1.1rem;
+}
+
+.info-section {
+  background-color: #fff;
+  padding: 60px 0px; /* more vertical space */
+}
+
+.info-section p {
+  font-family: SoDoSans, Helvetica Neue, Helvetica, Arial, sans-serif;
+  color: #1e1e1e;
+  font-size: 0.8rem;
+  font-weight: 500;
+  line-height: 1.7;
+  text-align: center;
+  margin: 0 auto;
+  max-width: 850px; /* keeps lines readable */
+}
+
+/* Divider line full width */
+.footer-divider {
+  height: 1px;
+  width: 100%;
+  background-color: #ccc;
+  margin: 0;
+}
+.divider {
+    position: relative;
+    left: 0;
+    width: 100%;
+    max-width: 100%;
+    background-color: #555;
+    height: 1px;
+}
+.second-last-footer {
+  background-color: #fff;
+  color: #000;
+  padding-top: 40px;
+  padding-bottom:40px;
+}
+
+.footer-heading {
+  font-weight: 00;
+  margin-bottom: 24px;
+}
+
+.second-last-footer ul li {
+  margin-bottom: 10px;
+}
+
+.second-last-footer a {
+  text-decoration: none;
+  color: #555;
+  transition: color 0.3s ease;
+  font-size: 17px;
+
+}
+
+.second-last-footer a:hover {
+  color: #000;
+}
+
+.second-last-footer .container-fluid {
+  padding-left: 40px; /* minimal left padding */
+}
+
+.second-last-footer {
+  background-color: #fff;
+  color: #000;
+  padding-top: 40px;
+  padding-bottom: 40px;
+  text-align: left; /* ✅ ensures all text starts from left */
+}
+
+/* Remove default container padding on large screens */
+.second-last-footer .container-fluid {
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+}
+
+/* Optional: keep a small margin from window edge */
+.second-last-footer .row {
+  margin-left: 40px; /* ✅ small clean left margin like Starbucks */
+}
+
+/* Footer headings and links stay aligned left */
+.footer-heading,
+.second-last-footer ul,
+.second-last-footer li,
+.second-last-footer a {
+  text-align: left !important;
+}
+
+
+/* Stack all footer columns vertically under 1024px */
+@media (max-width: 1023px) {
+    .footer-column {
+        width: 100% !important;   /* full width */
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+}
+
+footer {
+  background-color: #fff;
+}
+
+/* Keep everything left-aligned */
+footer .container {
+  text-align: left;
+}
+
+@media (max-width: 990px) {
+    .hello {
+        padding-left: 17px !important; 
+    }
+}
+
+/* Social icons */
+.social-btn {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  color: #000;
+  background-color: transparent;
+  text-decoration: none;
+  transition: background-color 0.3s ease;
+  font-size: 22px;
+  margin-right: 8px; /* consistent small spacing */
+  vertical-align: middle;
+}
+
+.social-btn:hover {
+  background-color: #e0e0e0; /* soft grey hover circle */
+  color: #000; /* icon stays black */
+}
+
+/* Footer links */
+.footer-link {
+  color: #000;
+  text-decoration: none;
+  font-size: 0.95rem;
+  display: block;
+}
+
+.footer-link:hover {
+  text-decoration-line: underline;
+  color: #000;
+}
+
+
+
+
+
+
+
+
+
